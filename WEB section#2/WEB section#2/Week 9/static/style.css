@@ -1,0 +1,5 @@
+/* small test stylesheet served from /static/style.css */
+body { background: #f8f9fa; }
+.container { margin-top: 48px; }
+/* make invalid classes visible for quick testing */
+.border-drak { border: 1px solid #dc3545 !important; }
